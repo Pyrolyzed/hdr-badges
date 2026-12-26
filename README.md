@@ -17,16 +17,22 @@ looked up by name. Answers are cached for two weeks in `<Steam>/config/hdrbadges
 
 Desktop mode only, not Big Picture.
 
+## Install
+
+Requires [Millennium](https://steambrew.app) >= 3.4.0.
+
+1. Download `com.pyro.hdrbadges.star` from the [latest release](https://github.com/Pyrolyzed/hdr-badges/releases/latest).
+2. Put it in `<Steam>/millennium/plugins`.
+3. Restart Steam, enable HDR Badges in Millennium's plugin settings, and restart again if asked.
+
 ## Build
 
-Requires Millennium >= 3.4.0 and [Bun](https://bun.com/).
+Requires [Bun](https://bun.com/). The build installs the plugin into Steam.
 
 ```bash
 bun install
 bun run build
 ```
-
-Enable the plugin in Millennium's settings and restart Steam.
 
 ## License
 
