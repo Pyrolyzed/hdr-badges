@@ -1,0 +1,16 @@
+{
+  "name": "hdr-badges",
+  "private": true,
+  "license": "Unlicense",
+  "scripts": {
+    "dev": "starlight watch",
+    "build": "starlight pack",
+    "prepare": "starlight lsp"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.1",
+    "@types/react-dom": "19.1.1",
+    "@steambrew/starlight": "^1.1.3",
+    "typescript": "^5.9.0"
+  }
+}
